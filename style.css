@@ -1,0 +1,170 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            line-height: 1.6;
+        }
+        #navbar {
+            position: sticky;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            padding: 0.5rem 5rem;
+            background: black;
+            box-shadow: 5px 5px 20px black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: 800;
+            color: brown;
+            text-decoration: none;
+        }
+        #navbar ul {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+        }
+        #navbar ul li a {
+            color: aliceblue;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+        }
+        #navbar ul li a:hover {
+            border-bottom: 2px solid brown;
+        }
+        #navbar form {
+            display: flex;
+            gap: 0.5rem;
+        }
+        #navbar input[type="search"] {
+            padding: 0.3rem 0.5rem;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        #navbar button {
+            color: black;
+            background: brown;
+            width: 5rem;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+        }
+        #navbar button:hover {
+            color: aliceblue;
+        }
+        section {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        #home {
+            background: linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.4)), url('./ima&vid/truck-working-field-sunny-day.jpg');
+            background-position: center;
+            background-size: cover;
+            color: aliceblue;
+        }
+        #home h1 {
+            font-size: 90px;
+            letter-spacing: 5px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        #about {
+            background: linear-gradient(#000000,rgb(255, 255, 255));
+            padding: 2rem 1rem;
+        }
+        #about h1 {
+            font-size: 50px;
+            font-weight: 800;
+            color: white;
+        }
+        #about .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+        }
+        #about img {
+            max-width: 100%;
+            height: auto;
+        }
+        #about .text {
+            max-width: 600px;
+        }
+        #product {
+            background: rgb(255, 255, 255);
+            padding: 2rem 1rem;
+        }
+        #product h1 {
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .card {
+            width: 250px;
+            background: gold;
+            border: none;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 1rem;
+        }
+        @media (max-width: 768px) {
+            #navbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            #navbar ul {
+                flex-direction: column;
+                width: 100%;
+            }
+        }.footer {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  padding: 20px 10px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-content {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #4CAF50; /* green hover effect */
+}
